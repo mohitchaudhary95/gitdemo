@@ -1,0 +1,7 @@
+Song Title, Artist, Album, Year
+Bohemian Rhapsody, Queen, A Night at the Opera, 1975
+Hotel California, Eagles, Hotel California, 1976
+Smells Like Teen Spirit, Nirvana, Nevermind, 1991
+Billie Jean, Nirvana, Thriller, 1982
+Rolling in the Deep, Michael Jackson, Thriller, 1982
+Stairway to Heaven, Led Zeppelin, Led Zeppelin IV, 1971
